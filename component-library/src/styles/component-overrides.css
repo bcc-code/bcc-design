@@ -90,6 +90,20 @@
 	font: var(--label-md);
 }
 
+@media (hover: none) {
+	.p-datepicker-day:not(.p-datepicker-day-selected):not(.p-disabled):hover,
+	.p-datepicker-month:not(.p-datepicker-month-selected):not(.p-disabled):hover,
+	.p-datepicker-year:not(.p-datepicker-year-selected):not(.p-disabled):hover {
+		background: transparent;
+		color: var(--p-datepicker-date-color);
+	}
+
+	.p-datepicker-today > .p-datepicker-day:not(.p-datepicker-day-selected):not(.p-disabled):hover {
+		background: var(--p-datepicker-today-background);
+		color: var(--p-datepicker-today-color);
+	}
+}
+
 /**
 * BccSelect
 **/
