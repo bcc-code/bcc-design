@@ -38,10 +38,6 @@ pmOnFail: download
 strictDepBuilds: true
 blockExoticSubdeps: true
 trustPolicy: no-downgrade
-trustPolicyExclude:
-  # 6.x security backport (July 2023), published without provenance after 7.5.4
-  # had it. Required by firebase-tools (configstore > make-dir@3).
-  - 'semver@6.3.1'
 
 # Only install package versions that have been public for at least seven days.
 minimumReleaseAge: 10080
