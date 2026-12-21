@@ -66,6 +66,31 @@
 }
 
 /**
+* BccDatePicker
+**/
+
+.p-datepicker-input-icon-container {
+	--p-icon-size: var(--icon-size-sm);
+	color: var(--color-icon-default);
+}
+
+.p-datepicker-prev-button,
+.p-datepicker-next-button {
+	--p-icon-size: var(--icon-size-sm);
+	width: calc(var(--spacing) * 10);
+	height: calc(var(--spacing) * 10);
+}
+
+.p-datepicker-select-month,
+.p-datepicker-select-year {
+	font: var(--heading-sm);
+}
+
+.p-datepicker-buttonbar .p-button {
+	font: var(--label-md);
+}
+
+/**
 * BccSelect
 **/
 .p-select {
