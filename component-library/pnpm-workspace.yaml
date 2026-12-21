@@ -6,6 +6,9 @@ overrides:
   source-map-js: '>=1.2.2'
   # gaxios@6 (via firebase-tools) depends on uuid@^9; 11.x keeps the CommonJS v4 export it uses.
   'uuid@<11.1.1': '^11.1.1'
+  # firebase-tools 15 pins tar ^7, and only tar 8 fixes the 2026 node-tar advisories.
+  # Remove once firebase-tools >=16 (tar ^8) is installed.
+  'tar@<8.1.0': '^8.1.7'
 
 publicHoistPattern:
   # Hoist Storybook and related deps so the preview iframe can resolve them.
