@@ -9,3 +9,8 @@ trustPolicy: no-downgrade
 # Only install package versions that have been public for at least seven days.
 minimumReleaseAge: 10080
 minimumReleaseAgeStrict: true
+
+overrides:
+  # svgo 2 (via css-select 4) still resolves css-what 6, which no svgo release
+  # replaces. css-what 8 keeps the parse() API css-select uses.
+  css-what: '^8.1.0'
