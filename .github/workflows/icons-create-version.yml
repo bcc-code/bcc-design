@@ -52,7 +52,10 @@ jobs:
           git config --global user.email "84040471+bcc-bot@users.noreply.github.com"
 
       - name: Version new ${{ github.event.inputs.version }} version
-        run: pnpm run create-version ${{ github.event.inputs.version }} ${{ github.event.inputs.channel }}
+        env:
+          VERSION: ${{ github.event.inputs.version }}
+          CHANNEL: ${{ github.event.inputs.channel }}
+        run: pnpm run create-version "$VERSION" "$CHANNEL"
         working-directory: icons
 
       - name: Push
